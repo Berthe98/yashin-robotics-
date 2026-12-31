@@ -1471,6 +1471,11 @@ body[data-view="home"] .ki-nav:not(.scrolled) .ki-menu-toggle span{background:#f
 
     const DEFAULT_NEWS = [
       {
+        id: 901, title: "New 3D design: a two-axis solar tracker", date: "2026-12-31",
+        content: "Explore our concept model of a two-axis solar tracker in 3D: rotate it, open up the gears and see how the parts fit together. It is an educational concept and has not been built or verified yet.",
+        image: "suivi-solaire.jpg", status: "upcoming", link: "suivi-solaire.html"
+      },
+      {
         id: 1, title: "Innovation Knows No Age: Shaping the Future in Ouagadougou", date: "2026-05-30",
         content: "In Ouagadougou, children aged 10 to 15 have proven that innovation knows no age. With limited resources but great brilliance, they designed a connected weather station, a smart feeder, and 3D-printed game controllers. On May 30th, at Daroul Houda, the Koulé Ingenium club opened the doors to its first technology exhibition. The result? Emotional, admiring, and proud parents. Because beyond circuits and sensors, these young people built something invisible but powerful: self-confidence, a sense of community, and the courage to lead. We have partnered with one local school to embed this robotics training into their everyday curriculum, and are planning to expand to more — aiming to equip hundreds of additional students with the tools to build their own future.",
         image: IMG.daroulHero, status: "completed", progress: 100,
@@ -1773,6 +1778,7 @@ body[data-view="home"] .ki-nav:not(.scrolled) .ki-menu-toggle span{background:#f
                 <div class="ki-news-date">${formatDate(n.date)}</div>
                 <div class="ki-news-title">${esc(n.title)}</div>
                 <p class="ki-news-text">${esc(n.content)}</p>
+                ${n.link ? `<a class="ki-btn ki-btn-primary" href="${esc(n.link)}">View in 3D</a>` : ''}
                 ${progressHtml}
               </div>
             </div>
